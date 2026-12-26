@@ -31,6 +31,34 @@
 ![Timeline](docs/timeline.webp)
 </details>
 
+### 🔓 از ورود به سایت تا دانلود
+
+**۱. ورود به سایت**
+آدرس [arshiahub.ir/anticheat.php](https://arshiahub.ir/anticheat.php) را باز کنید. در پنجره‌ی خوش‌آمد «شروع دانلود» را بزنید. اگر پنجره بسته است، دکمه‌ی «دانلود قفل است» را بزنید.
+
+**۲. ورود با GitHub**
+«ورود با GitHub» را بزنید. رمز فقط در خود GitHub وارد می‌شود. اگر حساب ندارید، [اینجا بسازید](https://github.com/signup).
+
+**۳. Follow کردن (الزامی)**
+هر دو صفحه را Follow کنید: [ArshiaRahnama](https://github.com/ArshiaRahnama) و [UniqueProject-X](https://github.com/UniqueProject-X).
+
+**۴. Star دادن (الزامی)**
+به **هر سه** پروژه‌ای که در پنجره‌ی قفل نمایش داده می‌شود Star بدهید. دکمه باید به `Starred` تغییر کند.
+
+**۵. باز کردن قفل**
+به سایت برگردید و «بررسی و باز کردن» را بزنید. مرحله‌های انجام‌شده سبز می‌شوند.
+
+**۶. دانلود**
+«دریافت آخرین نسخه» را بزنید. فایل `Unique_AntiCheat-2.3.1.zip` دانلود می‌شود. بعد طبق بخش «نصب» ادامه دهید.
+
+<details><summary><b>قفل باز نشد؟</b></summary>
+
+- یک دقیقه صبر کنید و دوباره «بررسی» را بزنید.
+- مطمئن شوید با همان حساب GitHub وارد شده‌اید که با آن Follow و Star کرده‌اید.
+- هر سه Star و هر دو Follow را چک کنید.
+- اگر نوشت GitHub پاسخ نمی‌دهد، کمی بعد دوباره امتحان کنید.
+</details>
+
 ### 📦 نصب
 1. فایل را از [سایت رسمی](https://arshiahub.ir/anticheat.php) دانلود و در `resources` اکسترکت کنید. نام پوشه باید `Unique_AntiCheat` باشد.
 2. فایل `sql/install.sql` را در دیتابیس Import کنید.

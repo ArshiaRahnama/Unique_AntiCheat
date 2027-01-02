@@ -1,4 +1,4 @@
-<h1 align="center">🛡️ Unique AntiCheat</h1>
+<h1 align="center">Unique AntiCheat — FiveM / VMP Anti-Cheat &amp; Admin Panel</h1>
 <p align="center"><b><a href="https://arshiahub.ir/anticheat.php">وب‌سایت و دانلود رسمی</a> • نسخه 2.3.1 • FiveM / VMP</b></p>
 
 ### 🚀 Unique AntiCheat چیست؟
@@ -91,6 +91,18 @@ exports['Unique_AntiCheat']:UnbanPlayer(...)
 exports['Unique_AntiCheat']:isAdmin(...)
 ```
 راهنمای کامل توسعه‌دهنده در فایل `SDK.md` داخل بسته است.
+
+### پرسش‌های متداول
+
+**آیا کد منبع آنتی‌چیت در این مخزن منتشر شده؟**
+
+خیر. این مخزن راهنمای نصب و تصاویر پنل را در اختیار شما می‌گذارد. برای دریافت بسته از [صفحهٔ رسمی دانلود](https://arshiahub.ir/anticheat.php) استفاده کنید. شرایط استفاده در [مجوز](LICENSE) آمده است.
+
+**اگر پنل باز نشد، از کجا شروع کنم؟**
+
+ابتدا با `uniqueac_doctor` نصب را بررسی کنید. سپس مطمئن شوید حساب شما دسترسی ادمین دارد و دستور `/uniqueacmenu` را در بازی اجرا کنید.
+
+**پروژه‌های مرتبط** · [بررسی فایل‌های سرور](https://github.com/ArshiaRahnama/Unique_Scanner) · [رسیدگی به گزارش بازیکنان](https://github.com/ArshiaRahnama/Unique_Reports)
 
 ### 📜 لایسنس
 © 2026 **Arshia Rahnama** — تمام حقوق محفوظ است. استفاده فقط برای سرور خودتان. بازنشر، آپلود مجدد و فروش **ممنوع** است. متن کامل: [LICENSE](LICENSE)
